@@ -7,7 +7,7 @@ export LAB_T0=1794700800          # 2026-11-15T00:00:00Z, 앱의 「지금」
 export GC_FLAGS="-XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:InitiatingHeapOccupancyPercent=45 -XX:ParallelGCThreads=4 -XX:ConcGCThreads=1"
 export TZ_FLAG="-Duser.timezone=UTC"
 
-# 랩 로컬 MySQL 컨테이너에만 보낸다. 값은 합성 데이터, 자격은 랩 더미 값.
+# 실험 로컬 MySQL 컨테이너에만 보낸다. 값은 합성 데이터, 자격은 실험용 더미 값.
 sql() { docker compose exec -T mysql mysql -uroot -proot -N -B -e "$1" 2>/dev/null; }
 sqlt() { docker compose exec -T mysql mysql -uroot -proot -B -e "$1" 2>/dev/null; }
 

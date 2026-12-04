@@ -2,7 +2,7 @@ package lab.core;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
-/** 랩 설정. 값은 환경 변수(LAB_*)로 회차마다 바꾼다. */
+/** 실험 설정. 값은 환경 변수(LAB_*)로 회차마다 바꾼다. */
 @ConfigurationProperties("lab")
 public class LabProperties {
     /** Prometheus 주소 */

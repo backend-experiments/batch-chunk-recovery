@@ -18,7 +18,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 /**
  * 5분 @Scheduled. 같은 잡이 돌고 있으면 띄우지 않는다.
- * 잡 파라미터 end = 지금(주입 Clock, 랩에서는 T0 고정).
+ * 잡 파라미터 end = 지금(주입 Clock, 실험에서는 T0 고정).
  */
 @RestController
 public class Launcher {

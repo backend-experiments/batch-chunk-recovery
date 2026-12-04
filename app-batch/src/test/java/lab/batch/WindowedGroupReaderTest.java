@@ -21,7 +21,7 @@ import lab.core.RunPhase;
 import lab.core.row.AuditedRow;
 import lab.core.store.Watermark;
 
-/** 윈도우 조회가 양 끝을 포함해도 경계 시각을 한 번만 내보내는지 (batch-chunk-recovery-lab#2). */
+/** 윈도우 조회가 양 끝을 포함해도 경계 시각을 한 번만 내보내는지 (batch-chunk-recovery#2). */
 class WindowedGroupReaderTest {
 
     static final long START = 1_794_614_400L;      // T0 − 1일

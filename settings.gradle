@@ -1,2 +1,2 @@
-rootProject.name = 'batch-chunk-recovery-lab'
+rootProject.name = 'batch-chunk-recovery'
 include 'lab-core', 'app-jobrunr', 'app-batch'
