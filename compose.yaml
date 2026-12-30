@@ -1,0 +1,35 @@
+name: batch-recovery
+
+services:
+  postgres:
+    image: postgres:18.7
+    environment:
+      POSTGRES_DB: lab
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "lab", "-d", "lab", "-h", "127.0.0.1"]
+      interval: 2s
+      retries: 30
+
+  sample-api:
+    image: eclipse-temurin:25-jre-noble
+    volumes: ["./sample-api/build/libs/sample-api.jar:/app/app.jar:ro"]
+    command: ["java", "-Xmx256m", "-jar", "/app/app.jar"]
+
+  collector:
+    image: eclipse-temurin:25-jre-noble
+    profiles: ["collector"]        # 측정 스크립트가 회차마다 새로 만든다
+    cpus: 2
+    mem_limit: 2g
+    ports: ["127.0.0.1:18090:8080"]
+    environment:
+      DB_HOST: postgres
+      SAMPLE_API_URL: http://sample-api:8080
+      METHOD: ${METHOD:-full}
+      WINDOW_MINUTES: ${WINDOW_MINUTES:-60}
+      MEASURE_LIVE_SET: ${MEASURE_LIVE_SET:-false}
+      PAUSE_AT_CHUNK: ${PAUSE_AT_CHUNK:-0}
+      RECOVER_ON_STARTUP: ${RECOVER_ON_STARTUP:-false}
+    volumes: ["./collector/build/libs/collector.jar:/app/app.jar:ro"]
+    command: ["java", "-Xmx${HEAP:-512m}", "-XX:+ExitOnOutOfMemoryError", "-jar", "/app/app.jar"]

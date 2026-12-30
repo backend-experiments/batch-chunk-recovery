@@ -1,0 +1,13 @@
+plugins {
+    id 'org.springframework.boot' version '4.2.1' apply false
+}
+
+subprojects {
+    apply plugin: 'java'
+
+    java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+
+    repositories { mavenCentral() }
+
+    tasks.withType(JavaCompile).configureEach { options.compilerArgs << '-parameters' }
+}

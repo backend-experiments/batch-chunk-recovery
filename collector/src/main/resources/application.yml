@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:5432/lab?reWriteBatchedInserts=true
+    username: lab
+    password: lab
+  sql:
+    init:
+      mode: always
+  batch:
+    job:
+      enabled: false          # 기동 때 자동 실행하지 않는다. JobRunr 가 실행한다
+    jdbc:
+      initialize-schema: always
+
+jobrunr:
+  background-job-server:
+    enabled: true
+    worker-count: 1
+    poll-interval-in-seconds: 5   # 재현 시간을 줄이려고 기본값(15초)보다 짧게 둔다. 중단 감지 시간은 이 값의 4배다
+  miscellaneous:
+    allow-anonymous-data-usage: false
+
+lab:
+  method: ${METHOD:full}                    # full | window | spring-batch
+  window-minutes: ${WINDOW_MINUTES:60}
+  chunk-rows: 1200
+  sample-api-url: ${SAMPLE_API_URL:http://localhost:8080}
+  measure-live-set: ${MEASURE_LIVE_SET:false}
+  pause-at-chunk: ${PAUSE_AT_CHUNK:0}
+  recover-on-startup: ${RECOVER_ON_STARTUP:false}

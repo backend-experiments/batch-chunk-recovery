@@ -1,0 +1,5 @@
+// 표본 API. 외부 라이브러리 없이 JDK 의 HTTP 서버만 쓴다.
+jar {
+    archiveFileName = 'sample-api.jar'
+    manifest { attributes 'Main-Class': 'lab.api.SampleApi' }
+}
