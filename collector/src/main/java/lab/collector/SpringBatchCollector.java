@@ -79,7 +79,7 @@ public class SpringBatchCollector {
         }
 
         @Bean
-        Job collectJob(JobRepository repository, Step collectStep) {
+        Job usageBatchJob(JobRepository repository, Step collectStep) {
             return new JobBuilder(JOB, repository).start(collectStep).build();
         }
 

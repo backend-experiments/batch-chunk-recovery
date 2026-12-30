@@ -79,6 +79,8 @@ def wait_ready():
             http("/ready")
             return
         except OSError:
+            if state()[0] == "exited":
+                break
             time.sleep(0.3)
     raise RuntimeError("수집기가 기동하지 않음")
 
