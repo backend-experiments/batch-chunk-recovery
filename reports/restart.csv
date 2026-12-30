@@ -1,0 +1,13 @@
+rep,method,range_hours,open_transactions_at_kill,rows_after_kill,batch_status_after_kill,resumed_at_row,orphan_detected_s,refused_retries,refusal,manual_steps,resumed_s,completed_s,expected_rows,rows,missing,duplicates,wrong_values
+1,전체 조회,12,1,166800,,166800,24.3,0,,0,34.1,35.4,345600,345600,0,0,0
+1,시간 윈도우,12,1,166800,,166800,24.3,0,,0,34.2,35.2,345600,345600,0,0,0
+1,Spring Batch,12,1,166800,STARTED,166800,24.4,2,JobExecutionAlreadyRunningException,1,74.3,75.7,345600,345600,0,0,0
+1,Spring Batch (기동 시 복구),12,1,166800,STARTED,166800,24.4,0,,0,34.3,35.7,345600,345600,0,0,0
+2,Spring Batch (기동 시 복구),12,1,166800,STARTED,166800,24.4,0,,0,34.3,35.7,345600,345600,0,0,0
+2,Spring Batch,12,1,166800,STARTED,166800,24.4,2,JobExecutionAlreadyRunningException,1,74.3,75.7,345600,345600,0,0,0
+2,시간 윈도우,12,1,166800,,166800,24.2,0,,0,34.1,35.1,345600,345600,0,0,0
+2,전체 조회,12,1,166800,,166800,24.3,0,,0,34.1,35.4,345600,345600,0,0,0
+3,전체 조회,12,1,166800,,166800,24.8,0,,0,34.6,35.8,345600,345600,0,0,0
+3,시간 윈도우,12,1,166800,,166800,24.3,0,,0,34.2,35.2,345600,345600,0,0,0
+3,Spring Batch,12,1,166800,STARTED,166800,24.4,2,JobExecutionAlreadyRunningException,1,74.3,75.7,345600,345600,0,0,0
+3,Spring Batch (기동 시 복구),12,1,166800,STARTED,166800,24.4,0,,0,34.3,35.9,345600,345600,0,0,0

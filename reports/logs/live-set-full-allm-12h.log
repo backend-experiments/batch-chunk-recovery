@@ -1,0 +1,32 @@
+2026-12-30T10:28:53.799412603Z 2026-12-30T10:28:53.796Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:28:53.800669270Z 2026-12-30T10:28:53.800Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:28:55.244989812Z 2026-12-30T10:28:55.244Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.663 seconds (process running for 1.893)
+2026-12-30T10:28:56.294728604Z 2026-12-30T10:28:56.294Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=full window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:28:56.321994896Z 2026-12-30T10:28:56.321Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=before_fetch bytes=20820768
+2026-12-30T10:28:57.094981896Z 2026-12-30T10:28:57.094Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767225600 to=1767268800 rows=345600 in_transaction=false ms=772
+2026-12-30T10:28:57.137742563Z 2026-12-30T10:28:57.137Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=after_fetch bytes=64583936
+2026-12-30T10:28:57.238700771Z 2026-12-30T10:28:57.238Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64691448
+2026-12-30T10:28:57.308608730Z 2026-12-30T10:28:57.308Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64692040
+2026-12-30T10:28:57.399060896Z 2026-12-30T10:28:57.398Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64691952
+2026-12-30T10:28:57.457121855Z 2026-12-30T10:28:57.456Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64692048
+2026-12-30T10:28:57.518480146Z 2026-12-30T10:28:57.518Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64692232
+2026-12-30T10:28:57.580063063Z 2026-12-30T10:28:57.579Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64692224
+2026-12-30T10:28:57.642230272Z 2026-12-30T10:28:57.641Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64692368
+2026-12-30T10:28:57.699224647Z 2026-12-30T10:28:57.698Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64694928
+2026-12-30T10:28:57.757753522Z 2026-12-30T10:28:57.757Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64695392
+2026-12-30T10:28:57.816363230Z 2026-12-30T10:28:57.816Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64695024
+2026-12-30T10:28:57.876433272Z 2026-12-30T10:28:57.876Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696344
+2026-12-30T10:28:57.936520188Z 2026-12-30T10:28:57.936Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696344
+2026-12-30T10:28:57.992537397Z 2026-12-30T10:28:57.992Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696344
+2026-12-30T10:28:58.048885397Z 2026-12-30T10:28:58.048Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696432
+2026-12-30T10:28:58.131513188Z 2026-12-30T10:28:58.131Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696816
+2026-12-30T10:28:58.195326772Z 2026-12-30T10:28:58.195Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696816
+2026-12-30T10:28:58.263461814Z 2026-12-30T10:28:58.263Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64696928
+2026-12-30T10:28:58.325636730Z 2026-12-30T10:28:58.325Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697328
+2026-12-30T10:28:58.382438480Z 2026-12-30T10:28:58.382Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697720
+2026-12-30T10:28:58.438245605Z 2026-12-30T10:28:58.437Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697720
+2026-12-30T10:28:58.493116605Z 2026-12-30T10:28:58.492Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697720
+2026-12-30T10:28:58.547012022Z 2026-12-30T10:28:58.546Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697720
+2026-12-30T10:28:58.601075355Z 2026-12-30T10:28:58.600Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697624
+2026-12-30T10:28:58.656189272Z 2026-12-30T10:28:58.655Z  INFO 1 --- [roundjob-worker] lab.collector.LiveSet                    : LIVE_SET point=in_chunk bytes=64697648
+2026-12-30T10:28:58.657361189Z 2026-12-30T10:28:58.657Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_END ms=2362

@@ -77,7 +77,7 @@
 
 ## 설정값과 이유
 
-모든 값은 이 실험의 이유로 정했습니다. 버전은 2026년 12월 30일의 최신 안정판이고, JDK 는 LTS 판을 골랐습니다.
+값마다 정한 이유는 다음과 같습니다. 버전은 2026년 12월 30일의 최신 안정판이고, JDK 는 LTS 판을 골랐습니다.
 
 | 값 | 이유 |
 |---|---|
@@ -116,7 +116,7 @@ Docker 와 JDK 25, Python 3 이 필요합니다.
 ```bash
 ./gradlew build
 REPORTS_DIR=/tmp/batch-recovery-check python3 scripts/measure.py check   # 짧은 동작 확인
-python3 scripts/measure.py all                                           # 전체 측정
+REPORTS_DIR=/tmp/batch-recovery-all python3 scripts/measure.py all       # 전체 측정
 ```
 
 ## 한계

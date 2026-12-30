@@ -1,0 +1,6 @@
+2026-12-30T10:32:31.126818165Z 2026-12-30T10:32:31.124Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:32:31.126948915Z 2026-12-30T10:32:31.126Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:32:32.539433457Z 2026-12-30T10:32:32.539Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.631 seconds (process running for 1.872)
+2026-12-30T10:32:33.593546416Z 2026-12-30T10:32:33.593Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=full window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:32:34.642075208Z 2026-12-30T10:32:34.641Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767225600 to=1767268800 rows=345600 in_transaction=false ms=1042
+2026-12-30T10:32:35.348498459Z 2026-12-30T10:32:35.348Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_END ms=1755

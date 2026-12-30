@@ -1,0 +1,10 @@
+rep,method,window_minutes,range_hours,run_ms,fetch_count,fetch_ms_total,fetch_in_transaction,expected_rows,rows,missing,duplicates,wrong_values
+1,전체 조회,,24,3154,1,1577,false,691200,691200,0,0,0
+1,시간 윈도우,60,24,3401,24,1450,false,691200,691200,0,0,0
+1,Spring Batch,60,24,3765,24,1271,true,691200,691200,0,0,0
+2,Spring Batch,60,24,3127,24,1081,true,691200,691200,0,0,0
+2,시간 윈도우,60,24,2483,24,1097,false,691200,691200,0,0,0
+2,전체 조회,,24,3447,1,1701,false,691200,691200,0,0,0
+3,전체 조회,,24,2660,1,1294,false,691200,691200,0,0,0
+3,시간 윈도우,60,24,2797,24,1160,false,691200,691200,0,0,0
+3,Spring Batch,60,24,3169,24,1099,true,691200,691200,0,0,0

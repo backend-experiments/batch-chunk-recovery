@@ -1,0 +1,53 @@
+2026-12-30T10:32:57.742028761Z 2026-12-30T10:32:57.739Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:32:57.743823261Z 2026-12-30T10:32:57.743Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:32:59.334935053Z 2026-12-30T10:32:59.334Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.874 seconds (process running for 2.158)
+2026-12-30T10:33:00.390112429Z 2026-12-30T10:33:00.388Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=window window_minutes=60 from=1767225600 to=1767398400
+2026-12-30T10:33:00.665658221Z 2026-12-30T10:33:00.665Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767225600 to=1767229200 rows=28800 in_transaction=false ms=273
+2026-12-30T10:33:00.860469179Z 2026-12-30T10:33:00.859Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767229200 to=1767232800 rows=28800 in_transaction=false ms=81
+2026-12-30T10:33:01.007392179Z 2026-12-30T10:33:01.006Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767232800 to=1767236400 rows=28800 in_transaction=false ms=64
+2026-12-30T10:33:01.116370429Z 2026-12-30T10:33:01.116Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767236400 to=1767240000 rows=28800 in_transaction=false ms=47
+2026-12-30T10:33:01.233730971Z 2026-12-30T10:33:01.233Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767240000 to=1767243600 rows=28800 in_transaction=false ms=44
+2026-12-30T10:33:01.320002471Z 2026-12-30T10:33:01.319Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767243600 to=1767247200 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:01.407221429Z 2026-12-30T10:33:01.406Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767247200 to=1767250800 rows=28800 in_transaction=false ms=27
+2026-12-30T10:33:01.490379596Z 2026-12-30T10:33:01.490Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767250800 to=1767254400 rows=28800 in_transaction=false ms=28
+2026-12-30T10:33:01.582036346Z 2026-12-30T10:33:01.581Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767254400 to=1767258000 rows=28800 in_transaction=false ms=35
+2026-12-30T10:33:01.688463096Z 2026-12-30T10:33:01.684Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767258000 to=1767261600 rows=28800 in_transaction=false ms=40
+2026-12-30T10:33:01.801181763Z 2026-12-30T10:33:01.800Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767261600 to=1767265200 rows=28800 in_transaction=false ms=34
+2026-12-30T10:33:01.914377013Z 2026-12-30T10:33:01.913Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767265200 to=1767268800 rows=28800 in_transaction=false ms=41
+2026-12-30T10:33:02.021020971Z 2026-12-30T10:33:02.020Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767268800 to=1767272400 rows=28800 in_transaction=false ms=37
+2026-12-30T10:33:02.115426180Z 2026-12-30T10:33:02.115Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767272400 to=1767276000 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:02.225617972Z 2026-12-30T10:33:02.225Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767276000 to=1767279600 rows=28800 in_transaction=false ms=37
+2026-12-30T10:33:02.337326847Z 2026-12-30T10:33:02.337Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767279600 to=1767283200 rows=28800 in_transaction=false ms=36
+2026-12-30T10:33:02.439528888Z 2026-12-30T10:33:02.439Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767283200 to=1767286800 rows=28800 in_transaction=false ms=34
+2026-12-30T10:33:02.572441388Z 2026-12-30T10:33:02.572Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767286800 to=1767290400 rows=28800 in_transaction=false ms=40
+2026-12-30T10:33:02.676651430Z 2026-12-30T10:33:02.676Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767290400 to=1767294000 rows=28800 in_transaction=false ms=34
+2026-12-30T10:33:02.761332055Z 2026-12-30T10:33:02.761Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767294000 to=1767297600 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:02.852669597Z 2026-12-30T10:33:02.852Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767297600 to=1767301200 rows=28800 in_transaction=false ms=33
+2026-12-30T10:33:02.937747639Z 2026-12-30T10:33:02.937Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767301200 to=1767304800 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:03.027228805Z 2026-12-30T10:33:03.026Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767304800 to=1767308400 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:03.149571055Z 2026-12-30T10:33:03.149Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767308400 to=1767312000 rows=28800 in_transaction=false ms=47
+2026-12-30T10:33:03.261418889Z 2026-12-30T10:33:03.261Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767312000 to=1767315600 rows=28800 in_transaction=false ms=44
+2026-12-30T10:33:03.359588680Z 2026-12-30T10:33:03.359Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767315600 to=1767319200 rows=28800 in_transaction=false ms=33
+2026-12-30T10:33:03.447726347Z 2026-12-30T10:33:03.447Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767319200 to=1767322800 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:03.535175972Z 2026-12-30T10:33:03.534Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767322800 to=1767326400 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:03.623685972Z 2026-12-30T10:33:03.623Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767326400 to=1767330000 rows=28800 in_transaction=false ms=33
+2026-12-30T10:33:03.748570056Z 2026-12-30T10:33:03.748Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767330000 to=1767333600 rows=28800 in_transaction=false ms=42
+2026-12-30T10:33:03.850526389Z 2026-12-30T10:33:03.850Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767333600 to=1767337200 rows=28800 in_transaction=false ms=35
+2026-12-30T10:33:03.944901972Z 2026-12-30T10:33:03.944Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767337200 to=1767340800 rows=28800 in_transaction=false ms=33
+2026-12-30T10:33:04.048940264Z 2026-12-30T10:33:04.048Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767340800 to=1767344400 rows=28800 in_transaction=false ms=43
+2026-12-30T10:33:04.157551222Z 2026-12-30T10:33:04.157Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767344400 to=1767348000 rows=28800 in_transaction=false ms=33
+2026-12-30T10:33:04.321290264Z 2026-12-30T10:33:04.321Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767348000 to=1767351600 rows=28800 in_transaction=false ms=37
+2026-12-30T10:33:04.420606389Z 2026-12-30T10:33:04.420Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767351600 to=1767355200 rows=28800 in_transaction=false ms=34
+2026-12-30T10:33:04.510428889Z 2026-12-30T10:33:04.510Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767355200 to=1767358800 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:04.594014514Z 2026-12-30T10:33:04.593Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767358800 to=1767362400 rows=28800 in_transaction=false ms=32
+2026-12-30T10:33:04.686017264Z 2026-12-30T10:33:04.685Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767362400 to=1767366000 rows=28800 in_transaction=false ms=32
+2026-12-30T10:33:04.774953306Z 2026-12-30T10:33:04.774Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767366000 to=1767369600 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:04.859924264Z 2026-12-30T10:33:04.859Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767369600 to=1767373200 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:04.941362639Z 2026-12-30T10:33:04.941Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767373200 to=1767376800 rows=28800 in_transaction=false ms=28
+2026-12-30T10:33:05.033284598Z 2026-12-30T10:33:05.033Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767376800 to=1767380400 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:05.116740348Z 2026-12-30T10:33:05.116Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767380400 to=1767384000 rows=28800 in_transaction=false ms=29
+2026-12-30T10:33:05.201660515Z 2026-12-30T10:33:05.201Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767384000 to=1767387600 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:05.283668181Z 2026-12-30T10:33:05.283Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767387600 to=1767391200 rows=28800 in_transaction=false ms=30
+2026-12-30T10:33:05.373051890Z 2026-12-30T10:33:05.372Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767391200 to=1767394800 rows=28800 in_transaction=false ms=31
+2026-12-30T10:33:05.475280431Z 2026-12-30T10:33:05.474Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767394800 to=1767398400 rows=28800 in_transaction=false ms=29
+2026-12-30T10:33:05.530920765Z 2026-12-30T10:33:05.530Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_END ms=5142

@@ -1,0 +1,38 @@
+2026-12-30T10:38:23.761976916Z 2026-12-30T10:38:23.760Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:38:23.762672375Z 2026-12-30T10:38:23.762Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:38:25.195851042Z 2026-12-30T10:38:25.195Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.641 seconds (process running for 1.896)
+2026-12-30T10:38:26.251648876Z 2026-12-30T10:38:26.251Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=spring-batch window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:38:26.331686668Z 2026-12-30T10:38:26.331Z  INFO 1 --- [roundjob-worker] lab.collector.WindowedSampleReader       : READER_OPEN next_from=1767225600
+2026-12-30T10:38:26.549214418Z 2026-12-30T10:38:26.548Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767225600 to=1767229200 rows=28800 in_transaction=true ms=216
+2026-12-30T10:38:26.845926668Z 2026-12-30T10:38:26.845Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767229200 to=1767232800 rows=28800 in_transaction=true ms=83
+2026-12-30T10:38:27.004864085Z 2026-12-30T10:38:27.004Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767232800 to=1767236400 rows=28800 in_transaction=true ms=46
+2026-12-30T10:38:27.143122543Z 2026-12-30T10:38:27.142Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767236400 to=1767240000 rows=28800 in_transaction=true ms=40
+2026-12-30T10:38:27.262874960Z 2026-12-30T10:38:27.262Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767240000 to=1767243600 rows=28800 in_transaction=true ms=30
+2026-12-30T10:38:27.365648127Z 2026-12-30T10:38:27.365Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767243600 to=1767247200 rows=28800 in_transaction=true ms=27
+2026-12-30T10:38:27.425837460Z 2026-12-30T10:38:27.423Z  INFO 1 --- [roundjob-worker] lab.collector.SampleWriter               : PAUSED_BEFORE_COMMIT chunk=140
+2026-12-30T10:38:29.670290878Z 2026-12-30T10:38:29.669Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:38:29.670732794Z 2026-12-30T10:38:29.670Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:38:31.045890128Z 2026-12-30T10:38:31.045Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.571 seconds (process running for 1.81)
+2026-12-30T10:39:02.123443643Z 2026-12-30T10:39:02.122Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=spring-batch window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:39:02.186613018Z 2026-12-30T10:39:02.186Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_FAILED error=org.springframework.batch.core.launch.JobExecutionAlreadyRunningException: A job execution for
+2026-12-30T10:39:02.191761518Z 2026-12-30T10:39:02.189Z  WARN 1 --- [roundjob-worker] o.jobrunr.server.BackgroundJobPerformer  : Job(id=01a2c687-9a34-712c-90e5-55754b122bab, jobName='lab.collector.CollectJob.run(1767225600,1767268800)') pro
+2026-12-30T10:39:02.191770810Z org.springframework.batch.core.launch.JobExecutionAlreadyRunningException: A job execution for this job is already running: JobExecution: id=1, version=1, startTime=2026-12-30T10:38:26.298106, endTime=null, la
+2026-12-30T10:39:02.191806560Z 	at lab.collector.SpringBatchCollector.collect(SpringBatchCollector.java:41) ~[!/:na]
+2026-12-30T10:39:02.191807476Z 	at lab.collector.CollectJob.run(CollectJob.java:27) ~[!/:na]
+2026-12-30T10:39:12.132193315Z 2026-12-30T10:39:12.131Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=spring-batch window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:39:12.141891856Z 2026-12-30T10:39:12.141Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_FAILED error=org.springframework.batch.core.launch.JobExecutionAlreadyRunningException: A job execution for
+2026-12-30T10:39:12.145391315Z 2026-12-30T10:39:12.144Z  WARN 1 --- [roundjob-worker] o.jobrunr.server.BackgroundJobPerformer  : Job(id=01a2c687-9a34-712c-90e5-55754b122bab, jobName='lab.collector.CollectJob.run(1767225600,1767268800)') pro
+2026-12-30T10:39:12.145404190Z org.springframework.batch.core.launch.JobExecutionAlreadyRunningException: A job execution for this job is already running: JobExecution: id=1, version=1, startTime=2026-12-30T10:38:26.298106, endTime=null, la
+2026-12-30T10:39:12.145435981Z 	at lab.collector.SpringBatchCollector.collect(SpringBatchCollector.java:41) ~[!/:na]
+2026-12-30T10:39:12.145436898Z 	at lab.collector.CollectJob.run(CollectJob.java:27) ~[!/:na]
+2026-12-30T10:39:12.409848523Z 2026-12-30T10:39:12.409Z  INFO 1 --- [nio-8080-exec-1] lab.collector.SpringBatchCollector       : RECOVERED execution_id=1
+2026-12-30T10:39:42.168790037Z 2026-12-30T10:39:42.165Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=spring-batch window_minutes=60 from=1767225600 to=1767268800
+2026-12-30T10:39:42.268839371Z 2026-12-30T10:39:42.268Z  INFO 1 --- [roundjob-worker] lab.collector.WindowedSampleReader       : READER_OPEN next_from=1767246450
+2026-12-30T10:39:42.553287079Z 2026-12-30T10:39:42.552Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767246450 to=1767250050 rows=28800 in_transaction=true ms=282
+2026-12-30T10:39:42.843705329Z 2026-12-30T10:39:42.843Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767250050 to=1767253650 rows=28800 in_transaction=true ms=66
+2026-12-30T10:39:43.017107121Z 2026-12-30T10:39:43.015Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767253650 to=1767257250 rows=28800 in_transaction=true ms=45
+2026-12-30T10:39:43.156245454Z 2026-12-30T10:39:43.156Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767257250 to=1767260850 rows=28800 in_transaction=true ms=39
+2026-12-30T10:39:43.279711871Z 2026-12-30T10:39:43.279Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767260850 to=1767264450 rows=28800 in_transaction=true ms=32
+2026-12-30T10:39:43.405467538Z 2026-12-30T10:39:43.404Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767264450 to=1767268050 rows=28800 in_transaction=true ms=38
+2026-12-30T10:39:43.513602288Z 2026-12-30T10:39:43.513Z  INFO 1 --- [roundjob-worker] lab.collector.SampleApiClient            : FETCH from=1767268050 to=1767268800 rows=6000 in_transaction=true ms=10
+2026-12-30T10:39:43.540776996Z 2026-12-30T10:39:43.540Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_END ms=1375

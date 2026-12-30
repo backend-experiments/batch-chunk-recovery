@@ -1,0 +1,154 @@
+rep,method,seconds_after_kill,event
+1,전체 조회,0.0,SIGKILL
+1,전체 조회,3.1,재기동 완료
+1,전체 조회,24.3,JobRunr FAILED (Orphaned job)
+1,전체 조회,24.3,JobRunr SCHEDULED
+1,전체 조회,29.2,JobRunr ENQUEUED
+1,전체 조회,34.1,JobRunr PROCESSING
+1,전체 조회,34.1,잡 시작
+1,전체 조회,35.4,잡 완료
+1,전체 조회,35.4,JobRunr SUCCEEDED
+1,시간 윈도우,0.0,SIGKILL
+1,시간 윈도우,3.1,재기동 완료
+1,시간 윈도우,24.3,JobRunr FAILED (Orphaned job)
+1,시간 윈도우,24.3,JobRunr SCHEDULED
+1,시간 윈도우,29.2,JobRunr ENQUEUED
+1,시간 윈도우,34.1,JobRunr PROCESSING
+1,시간 윈도우,34.2,잡 시작
+1,시간 윈도우,35.2,잡 완료
+1,시간 윈도우,35.2,JobRunr SUCCEEDED
+1,Spring Batch,0.0,SIGKILL
+1,Spring Batch,3.2,재기동 완료
+1,Spring Batch,24.4,JobRunr FAILED (Orphaned job)
+1,Spring Batch,24.4,JobRunr SCHEDULED
+1,Spring Batch,29.3,JobRunr ENQUEUED
+1,Spring Batch,34.3,JobRunr PROCESSING
+1,Spring Batch,34.3,잡 시작
+1,Spring Batch,34.4,잡 실패
+1,Spring Batch,34.4,JobRunr FAILED (An exception occurred during the performance of the job)
+1,Spring Batch,34.4,JobRunr SCHEDULED
+1,Spring Batch,39.4,JobRunr ENQUEUED
+1,Spring Batch,44.3,JobRunr PROCESSING
+1,Spring Batch,44.3,잡 시작
+1,Spring Batch,44.3,잡 실패
+1,Spring Batch,44.3,JobRunr FAILED (An exception occurred during the performance of the job)
+1,Spring Batch,44.3,JobRunr SCHEDULED
+1,Spring Batch,44.6,Spring Batch 실행 복구
+1,Spring Batch,44.6,수동 복구 호출
+1,Spring Batch,69.4,JobRunr ENQUEUED
+1,Spring Batch,74.3,JobRunr PROCESSING
+1,Spring Batch,74.3,잡 시작
+1,Spring Batch,75.7,잡 완료
+1,Spring Batch,75.7,JobRunr SUCCEEDED
+1,Spring Batch (기동 시 복구),0.0,SIGKILL
+1,Spring Batch (기동 시 복구),3.2,재기동 완료
+1,Spring Batch (기동 시 복구),3.2,Spring Batch 실행 복구
+1,Spring Batch (기동 시 복구),24.4,JobRunr FAILED (Orphaned job)
+1,Spring Batch (기동 시 복구),24.4,JobRunr SCHEDULED
+1,Spring Batch (기동 시 복구),29.3,JobRunr ENQUEUED
+1,Spring Batch (기동 시 복구),34.3,JobRunr PROCESSING
+1,Spring Batch (기동 시 복구),34.3,잡 시작
+1,Spring Batch (기동 시 복구),35.7,잡 완료
+1,Spring Batch (기동 시 복구),35.7,JobRunr SUCCEEDED
+2,Spring Batch (기동 시 복구),0.0,SIGKILL
+2,Spring Batch (기동 시 복구),3.2,재기동 완료
+2,Spring Batch (기동 시 복구),3.3,Spring Batch 실행 복구
+2,Spring Batch (기동 시 복구),24.4,JobRunr FAILED (Orphaned job)
+2,Spring Batch (기동 시 복구),24.4,JobRunr SCHEDULED
+2,Spring Batch (기동 시 복구),29.4,JobRunr ENQUEUED
+2,Spring Batch (기동 시 복구),34.3,JobRunr PROCESSING
+2,Spring Batch (기동 시 복구),34.3,잡 시작
+2,Spring Batch (기동 시 복구),35.7,잡 완료
+2,Spring Batch (기동 시 복구),35.7,JobRunr SUCCEEDED
+2,Spring Batch,0.0,SIGKILL
+2,Spring Batch,3.2,재기동 완료
+2,Spring Batch,24.4,JobRunr FAILED (Orphaned job)
+2,Spring Batch,24.4,JobRunr SCHEDULED
+2,Spring Batch,29.3,JobRunr ENQUEUED
+2,Spring Batch,34.2,JobRunr PROCESSING
+2,Spring Batch,34.2,잡 시작
+2,Spring Batch,34.3,잡 실패
+2,Spring Batch,34.3,JobRunr FAILED (An exception occurred during the performance of the job)
+2,Spring Batch,34.3,JobRunr SCHEDULED
+2,Spring Batch,39.4,JobRunr ENQUEUED
+2,Spring Batch,44.2,JobRunr PROCESSING
+2,Spring Batch,44.3,잡 시작
+2,Spring Batch,44.3,잡 실패
+2,Spring Batch,44.3,JobRunr FAILED (An exception occurred during the performance of the job)
+2,Spring Batch,44.3,JobRunr SCHEDULED
+2,Spring Batch,44.7,Spring Batch 실행 복구
+2,Spring Batch,44.7,수동 복구 호출
+2,Spring Batch,69.4,JobRunr ENQUEUED
+2,Spring Batch,74.3,JobRunr PROCESSING
+2,Spring Batch,74.3,잡 시작
+2,Spring Batch,75.7,잡 완료
+2,Spring Batch,75.7,JobRunr SUCCEEDED
+2,시간 윈도우,0.0,SIGKILL
+2,시간 윈도우,3.1,재기동 완료
+2,시간 윈도우,24.2,JobRunr FAILED (Orphaned job)
+2,시간 윈도우,24.2,JobRunr SCHEDULED
+2,시간 윈도우,29.2,JobRunr ENQUEUED
+2,시간 윈도우,34.1,JobRunr PROCESSING
+2,시간 윈도우,34.1,잡 시작
+2,시간 윈도우,35.1,잡 완료
+2,시간 윈도우,35.1,JobRunr SUCCEEDED
+2,전체 조회,0.0,SIGKILL
+2,전체 조회,3.1,재기동 완료
+2,전체 조회,24.3,JobRunr FAILED (Orphaned job)
+2,전체 조회,24.3,JobRunr SCHEDULED
+2,전체 조회,29.2,JobRunr ENQUEUED
+2,전체 조회,34.1,JobRunr PROCESSING
+2,전체 조회,34.1,잡 시작
+2,전체 조회,35.4,JobRunr SUCCEEDED
+2,전체 조회,35.4,잡 완료
+3,전체 조회,0.0,SIGKILL
+3,전체 조회,3.5,재기동 완료
+3,전체 조회,24.8,JobRunr FAILED (Orphaned job)
+3,전체 조회,24.8,JobRunr SCHEDULED
+3,전체 조회,29.7,JobRunr ENQUEUED
+3,전체 조회,34.6,JobRunr PROCESSING
+3,전체 조회,34.6,잡 시작
+3,전체 조회,35.8,잡 완료
+3,전체 조회,35.8,JobRunr SUCCEEDED
+3,시간 윈도우,0.0,SIGKILL
+3,시간 윈도우,3.1,재기동 완료
+3,시간 윈도우,24.3,JobRunr FAILED (Orphaned job)
+3,시간 윈도우,24.3,JobRunr SCHEDULED
+3,시간 윈도우,29.2,JobRunr ENQUEUED
+3,시간 윈도우,34.2,JobRunr PROCESSING
+3,시간 윈도우,34.2,잡 시작
+3,시간 윈도우,35.2,잡 완료
+3,시간 윈도우,35.2,JobRunr SUCCEEDED
+3,Spring Batch,0.0,SIGKILL
+3,Spring Batch,3.2,재기동 완료
+3,Spring Batch,24.4,JobRunr FAILED (Orphaned job)
+3,Spring Batch,24.4,JobRunr SCHEDULED
+3,Spring Batch,29.3,JobRunr ENQUEUED
+3,Spring Batch,34.2,JobRunr PROCESSING
+3,Spring Batch,34.2,잡 시작
+3,Spring Batch,34.3,잡 실패
+3,Spring Batch,34.3,JobRunr FAILED (An exception occurred during the performance of the job)
+3,Spring Batch,34.3,JobRunr SCHEDULED
+3,Spring Batch,39.3,JobRunr ENQUEUED
+3,Spring Batch,44.2,JobRunr PROCESSING
+3,Spring Batch,44.2,잡 시작
+3,Spring Batch,44.3,잡 실패
+3,Spring Batch,44.3,JobRunr FAILED (An exception occurred during the performance of the job)
+3,Spring Batch,44.3,JobRunr SCHEDULED
+3,Spring Batch,44.5,Spring Batch 실행 복구
+3,Spring Batch,44.5,수동 복구 호출
+3,Spring Batch,69.3,JobRunr ENQUEUED
+3,Spring Batch,74.3,JobRunr PROCESSING
+3,Spring Batch,74.3,잡 시작
+3,Spring Batch,75.7,잡 완료
+3,Spring Batch,75.7,JobRunr SUCCEEDED
+3,Spring Batch (기동 시 복구),0.0,SIGKILL
+3,Spring Batch (기동 시 복구),3.2,재기동 완료
+3,Spring Batch (기동 시 복구),3.2,Spring Batch 실행 복구
+3,Spring Batch (기동 시 복구),24.4,JobRunr FAILED (Orphaned job)
+3,Spring Batch (기동 시 복구),24.4,JobRunr SCHEDULED
+3,Spring Batch (기동 시 복구),29.4,JobRunr ENQUEUED
+3,Spring Batch (기동 시 복구),34.3,JobRunr PROCESSING
+3,Spring Batch (기동 시 복구),34.3,잡 시작
+3,Spring Batch (기동 시 복구),35.9,잡 완료
+3,Spring Batch (기동 시 복구),35.9,JobRunr SUCCEEDED

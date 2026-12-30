@@ -1,0 +1,5 @@
+2026-12-30T10:32:47.090860673Z 2026-12-30T10:32:47.089Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Starting CollectorApp using Java 25.0.5.1 with PID 1 (/app/app.jar started by root in /)
+2026-12-30T10:32:47.091428839Z 2026-12-30T10:32:47.091Z  INFO 1 --- [           main] lab.collector.CollectorApp               : No active profile set, falling back to 1 default profile: "default"
+2026-12-30T10:32:48.516286548Z 2026-12-30T10:32:48.516Z  INFO 1 --- [           main] lab.collector.CollectorApp               : Started CollectorApp in 1.667 seconds (process running for 1.93)
+2026-12-30T10:32:49.566271382Z 2026-12-30T10:32:49.565Z  INFO 1 --- [roundjob-worker] lab.collector.CollectJob                 : RUN_START method=full window_minutes=60 from=1767225600 to=1767398400
+2026-12-30T10:32:56.280741885Z Terminating due to java.lang.OutOfMemoryError: Java heap space
